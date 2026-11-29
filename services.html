@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | CUC Home Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="CUC Home Care, home">
+      <span class="logo-text">
+        <span class="logo-hour">CUC</span>
+        <span class="logo-home">home care</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html" aria-current="page">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-referral" href="#" data-whatsapp>Chat on Whatsapp</a>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- ===== 1. Intro ===== -->
+    <section class="services-intro">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="dot" aria-hidden="true"></span>
+        <span aria-current="page">Services</span>
+      </nav>
+
+      <h1>Care that fits <em>your life</em></h1>
+      <p>From daily support at home to help during a hospital stay, choose the care you need and the caregiver you trust.</p>
+
+      <ul class="service-jump" aria-label="Jump to a service">
+        <li><a href="#disability">Disability services</a></li>
+        <li><a href="#community">Community supports</a></li>
+        <li><a href="#nursing">Nursing services</a></li>
+        <li><a href="#hospital">Hospital care services</a></li>
+      </ul>
+    </section>
+
+    <!-- ===== 2. Services ===== -->
+    <section class="service-block" id="disability" aria-labelledby="disability-title">
+      <div class="service-panel card-navy" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M32 22c-4-6-13-3-11 4 1.500 5 8 9 11 11 3-2 9.500-6 11-11 2-7-7-10-11-4z"/>
+          <path d="M8 40c0-4 4-5 7-2l8 7c3 3 7 3 9 3M56 40c0-4-4-5-7-2l-8 7"/>
+          <path d="M10 56l6-8M54 56l-6-8"/>
+        </svg>
+      </div>
+      <div class="service-copy">
+        <h2 id="disability-title">Disability services</h2>
+        <p>Steady, respectful support for people living with intellectual or physical disabilities, so they can live as independently as possible.</p>
+        <ul class="service-list">
+          <li>Help with daily routines and personal care</li>
+          <li>Support to build skills and independence</li>
+          <li>Companionship and safe outings</li>
+          <li>Rest and relief for family caregivers</li>
+        </ul>
+        <a class="service-link" href="contact.html">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="service-block reverse" id="community" aria-labelledby="community-title">
+      <div class="service-panel card-orange" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 30L32 8l26 22M46 14v8"/>
+          <circle cx="22" cy="38" r="4"/>
+          <circle cx="42" cy="38" r="4"/>
+          <circle cx="32" cy="34" r="4"/>
+          <path d="M14 54c0-6 3-9 8-9M50 54c0-6-3-9-8-9M24 54c0-6 3-10 8-10s8 4 8 10"/>
+        </svg>
+      </div>
+      <div class="service-copy">
+        <h2 id="community-title">Community supports</h2>
+        <p>Everyday help that keeps people connected to their neighborhood, friends, and routines.</p>
+        <ul class="service-list">
+          <li>Errands, shopping, and appointments</li>
+          <li>Light household help</li>
+          <li>Social visits and community activities</li>
+          <li>Regular check-ins for older adults living alone</li>
+        </ul>
+        <a class="service-link" href="contact.html">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="service-block" id="nursing" aria-labelledby="nursing-title">
+      <div class="service-panel card-blue" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M32 50C16 40 12 30 14 22c2-8 12-9 18-2 6-7 16-6 18 2 1 4 0 8-3 12"/>
+          <path d="M20 33h6l3-5 5 9 3-4h5"/>
+          <circle cx="50" cy="14" r="7"/>
+          <path d="M50 11v6M47 14h6"/>
+        </svg>
+      </div>
+      <div class="service-copy">
+        <h2 id="nursing-title">Nursing services</h2>
+        <p>Skilled nursing care in the comfort of home, for recovery, long-term conditions, and ongoing health needs.</p>
+        <ul class="service-list">
+          <li>Medication reminders and management</li>
+          <li>Wound care and dressing changes</li>
+          <li>Blood pressure, sugar, and vital signs checks</li>
+          <li>Recovery support after illness or surgery</li>
+        </ul>
+        <a class="service-link" href="contact.html">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="service-block reverse" id="hospital" aria-labelledby="hospital-title">
+      <div class="service-panel card-peach" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="10" y="14" width="44" height="40" rx="3"/>
+          <path d="M32 24v20M22 34h20"/>
+          <path d="M24 14v-4h16v4"/>
+        </svg>
+      </div>
+      <div class="service-copy">
+        <h2 id="hospital-title">Hospital care services</h2>
+        <p>A caring presence when someone is admitted, so families can rest knowing their loved one is not alone.</p>
+        <ul class="service-list">
+          <li>Bedside companionship and assistance</li>
+          <li>Help with meals, movement, and personal comfort</li>
+          <li>Updates for family members</li>
+          <li>Support when it is time to go home</li>
+        </ul>
+        <a class="service-link" href="contact.html">Ask about this service <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <!-- ===== 3. How it works ===== -->
+    <section class="steps" aria-labelledby="steps-title">
+      <h2 id="steps-title">How to <em>get started</em></h2>
+
+      <ol class="steps-list">
+        <li>
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3>Tell us what you need</h3>
+          <p>Send a message or chat with us on WhatsApp.</p>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3>Meet your caregiver</h3>
+          <p>We talk through your needs and match you with a caregiver you are comfortable with.</p>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3>Start care</h3>
+          <p>Care begins at the time and place that suits you, and we keep checking in.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== 4. Call to action ===== -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <h2 id="cta-title">Better care begins <em>today</em></h2>
+      <p>Tell us what you need and we will help you take the first step.</p>
+      <div class="cta-buttons">
+        <a class="cta-btn" href="contact.html">Contact us</a>
+        <a class="cta-btn" href="#" data-whatsapp>Chat on Whatsapp</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="services.html#disability">Disability services</a></li>
+          <li><a href="services.html#community">Community supports</a></li>
+          <li><a href="services.html#nursing">Nursing services</a></li>
+          <li><a href="services.html#hospital">Hospital care services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="about.html#team-title">Leadership team</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Support</h2>
+        <ul>
+          <li><a href="contact.html">Contact us</a></li>
+          <li><a href="about.html#team-title">Resources</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Stay connected</h2>
+        <ul>
+          <li><a href="contact.html">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year">2026</span> CUC Home Care. All rights reserved.</p>
+      <ul class="footer-legal">
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#">Terms of use</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="java.js"></script>
+</body>
+</html>

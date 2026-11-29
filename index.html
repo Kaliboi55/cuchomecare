@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CUC Home Care | Enabling Independence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="CUC Home Care, home">
+      <span class="logo-text">
+        <span class="logo-hour">CUC</span>
+        <span class="logo-home">home care</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      
+      <a class="btn btn-referral" href="#" data-whatsapp>Chat on Whatsapp</a>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-img" src="images/Home_image.jpg" width="612" height="323" fetchpriority="high" alt="A hospital team applauding a smiling woman in a wheelchair">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <h1>
+          Everything changes<br>
+          when you choose<br>
+          your <em>own caregiver</em>
+        </h1>
+        <a class="btn btn-services" href="services.html">Our services</a>
+      </div>
+
+      <button class="float-btn cookie-btn" aria-label="Cookie settings">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M12 3a9 9 0 1 0 9 9 4 4 0 0 1-4-4 4 4 0 0 1-5-5z"/>
+          <circle cx="9" cy="11" r="1"/>
+          <circle cx="13" cy="15" r="1"/>
+          <circle cx="8" cy="15" r=".6"/>
+        </svg>
+      </button>
+
+      <button class="float-btn access-btn" aria-label="Accessibility options">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="4.5" r="1.6"/>
+          <path d="M5 8.5l7 1.5 7-1.5M12 10v5M9 20l3-5 3 5"/>
+        </svg>
+      </button>
+    </section>
+    <!-- ===== About preview ===== -->
+    <section class="home-about" aria-labelledby="home-about-title">
+      <img class="home-about-media" src="images/home_about.jpg" width="626" height="330" loading="lazy" alt="A nurse helping a smiling older man at home">
+      <div class="home-about-text">
+        <h2 id="home-about-title">Care built around <em>choice</em></h2>
+        <p>We help families choose their own caregiver, so care at home and in the community feels more personal and more consistent.</p>
+        <p>Meet the people behind CUC Home Care and the branches that serve your area.</p>
+        <a class="learn-more" href="about.html">Learn more about us <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <!-- ===== Services preview ===== -->
+    <section class="home-services" aria-labelledby="home-services-title">
+      <div class="home-heading">
+        <h2 id="home-services-title">How we can <em>help</em></h2>
+        <a class="learn-more" href="services.html">See all services <span aria-hidden="true">&rarr;</span></a>
+      </div>
+
+      <div class="values home-values">
+        <a class="value-card value-card-link card-navy" href="services.html#disability">
+          <svg class="value-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M32 22c-4-6-13-3-11 4 1.500 5 8 9 11 11 3-2 9.500-6 11-11 2-7-7-10-11-4z"/>
+            <path d="M8 40c0-4 4-5 7-2l8 7c3 3 7 3 9 3M56 40c0-4-4-5-7-2l-8 7"/>
+            <path d="M10 56l6-8M54 56l-6-8"/>
+          </svg>
+          <div>
+            <h3>Disability services</h3>
+            <p>Respectful daily support that builds independence.</p>
+            <span class="card-more">Learn more <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
+
+        <a class="value-card value-card-link card-orange" href="services.html#community">
+          <svg class="value-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 30L32 8l26 22M46 14v8"/>
+            <circle cx="22" cy="38" r="4"/>
+            <circle cx="42" cy="38" r="4"/>
+            <circle cx="32" cy="34" r="4"/>
+            <path d="M14 54c0-6 3-9 8-9M50 54c0-6-3-9-8-9M24 54c0-6 3-10 8-10s8 4 8 10"/>
+          </svg>
+          <div>
+            <h3>Community supports</h3>
+            <p>Everyday help that keeps people connected.</p>
+            <span class="card-more">Learn more <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
+
+        <a class="value-card value-card-link card-blue" href="services.html#nursing">
+          <svg class="value-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M32 50C16 40 12 30 14 22c2-8 12-9 18-2 6-7 16-6 18 2 1 4 0 8-3 12"/>
+            <path d="M20 33h6l3-5 5 9 3-4h5"/>
+            <circle cx="50" cy="14" r="7"/>
+            <path d="M50 11v6M47 14h6"/>
+          </svg>
+          <div>
+            <h3>Nursing services</h3>
+            <p>Skilled nursing care in the comfort of home.</p>
+            <span class="card-more">Learn more <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
+
+        <a class="value-card value-card-link card-peach" href="services.html#hospital">
+          <svg class="value-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="10" y="14" width="44" height="40" rx="3"/>
+            <path d="M32 24v20M22 34h20"/>
+            <path d="M24 14v-4h16v4"/>
+          </svg>
+          <div>
+            <h3>Hospital care services</h3>
+            <p>A caring presence during a hospital stay.</p>
+            <span class="card-more">Learn more <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== Contact preview ===== -->
+    <section class="cta-band" aria-labelledby="home-contact-title">
+      <h2 id="home-contact-title">Better care begins <em>today</em></h2>
+      <p>Tell us what you need. We have branches in these cities:</p>
+      <ul class="branch-chips">
+        <li>Port Harcourt</li>
+        <li>Umuahia</li>
+        <li>Owerri</li>
+        <li>Aba</li>
+        <li>Osogbo</li>
+      </ul>
+      <div class="cta-buttons">
+        <a class="cta-btn" href="contact.html">Contact us</a>
+        <a class="cta-btn" href="#" data-whatsapp>Chat on Whatsapp</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="services.html#disability">Disability services</a></li>
+          <li><a href="services.html#community">Community supports</a></li>
+          <li><a href="services.html#nursing">Nursing services</a></li>
+          <li><a href="services.html#hospital">Hospital care services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="about.html#team-title">Leadership team</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Support</h2>
+        <ul>
+          <li><a href="contact.html">Contact us</a></li>
+          <li><a href="about.html#team-title">Resources</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Stay connected</h2>
+        <ul>
+          <li><a href="contact.html">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year">2026</span> CUC Home Care. All rights reserved.</p>
+      <ul class="footer-legal">
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#">Terms of use</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="java.js"></script>
+</body>
+</html>

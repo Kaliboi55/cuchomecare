@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | CUC Home Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header (same as home page) ===== -->
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="CUC Home Care, home">
+      <span class="logo-text">
+        <span class="logo-hour">CUC</span>
+        <span class="logo-home">home care</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="about.html" aria-current="page">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-referral" href="#" data-whatsapp>Chat on Whatsapp</a>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- ===== 1. Intro with photo collage ===== -->
+    <section class="about-intro">
+      <div class="about-intro-text">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="dot" aria-hidden="true"></span>
+          <span aria-current="page">About Us</span>
+        </nav>
+
+        <h1>Redefining care through the <em>power of choice</em></h1>
+
+        <p>We help families choose their own caregiver, so care at home and in the community feels more personal and more consistent.</p>
+        <p>Today, we support older adults and people with intellectual and developmental disabilities, working alongside families and local partners.</p>
+      </div>
+
+      <div class="collage" aria-label="Photos of caregivers with the people they support">
+        <img class="collage-item c1" src="images/about_3.jpg"
+             onerror="this.onerror=null;this.src='images/image_3.jpeg'"
+             width="1200" height="800" loading="lazy"
+             alt="A nurse checking an older man's blood pressure at home">
+        <img class="collage-item c2" src="images/image_1.jpg"
+             width="414" height="400" loading="lazy"
+             alt="A caregiver helping an older woman walk with a walker">
+        <img class="collage-item c3" src="images/image_2.jpg"
+             width="539" height="360" loading="lazy"
+             alt="A nurse greeting a smiling older woman in a wheelchair">
+        <img class="collage-item c4" src="images/about_4.jpg"
+             onerror="this.onerror=null;this.src='images/image_4.jpg'"
+             width="1200" height="800" loading="lazy"
+             alt="A nurse helping an older woman check her blood sugar">
+      </div>
+    </section>
+
+    <!-- ===== 2. Values cards ===== -->
+    <section class="values" aria-labelledby="values-title">
+      <h2 id="values-title" class="visually-hidden">What we stand for</h2>
+
+      <article class="value-card card-navy">
+        <svg class="value-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M32 22c-4-6-13-3-11 4 1.500 5 8 9 11 11 3-2 9.500-6 11-11 2-7-7-10-11-4z"/>
+          <path d="M8 40c0-4 4-5 7-2l8 7c3 3 7 3 9 3M56 40c0-4-4-5-7-2l-8 7"/>
+          <path d="M10 56l6-8M54 56l-6-8"/>
+        </svg>
+        <div>
+          <h3>Easy from the start</h3>
+          <p>Clear steps and one point of contact for families and caregivers.</p>
+        </div>
+      </article>
+
+      <article class="value-card card-orange">
+        <svg class="value-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="32" cy="32" r="22"/>
+          <circle cx="32" cy="32" r="15"/>
+          <circle cx="32" cy="27" r="5"/>
+          <path d="M23 41c1-5 5-7 9-7s8 2 9 7"/>
+        </svg>
+        <div>
+          <h3>Person-centered</h3>
+          <p>Care built around each person's needs, preferences, and goals.</p>
+        </div>
+      </article>
+
+      <article class="value-card card-peach">
+        <svg class="value-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 30L32 8l26 22M46 14v8"/>
+          <circle cx="22" cy="38" r="4"/>
+          <circle cx="42" cy="38" r="4"/>
+          <circle cx="32" cy="34" r="4"/>
+          <path d="M14 54c0-6 3-9 8-9M50 54c0-6-3-9-8-9M24 54c0-6 3-10 8-10s8 4 8 10"/>
+        </svg>
+        <div>
+          <h3>Families first</h3>
+          <p>Choose a caregiver you trust, for steadier support and better outcomes.</p>
+        </div>
+      </article>
+
+      <article class="value-card card-blue">
+        <svg class="value-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M32 50C16 40 12 30 14 22c2-8 12-9 18-2 6-7 16-6 18 2 1 4 0 8-3 12"/>
+          <path d="M20 33h6l3-5 5 9 3-4h5"/>
+          <circle cx="50" cy="14" r="7"/>
+          <path d="M50 11v6M47 14h6"/>
+          <path d="M4 44h8v14H4zM12 48l12 1 14-6"/>
+        </svg>
+        <div>
+          <h3>Health equity and access</h3>
+          <p>Wider access to culturally aligned care in underserved communities.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== 3. Leadership team ===== -->
+    <section class="team" aria-labelledby="team-title">
+      <h2 id="team-title">Our <em>leadership team</em></h2>
+
+      <div class="team-grid">
+        <article class="team-card">
+          <div class="avatar a1" role="img" aria-label="Photo of Leader Name"></div>
+          <div class="team-info">
+            <h3>Leader Name</h3>
+            <p class="role">PORTHARCOURTH</p>
+          </div>
+          <div class="team-links">
+            <a class="read-bio" href="#">Contact <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="team-card">
+          <div class="avatar a2" role="img" aria-label="Photo of Leader Name"></div>
+          <div class="team-info">
+            <h3>Leader Name</h3>
+            <p class="role">UMUAHIA</p>
+          </div>
+          <div class="team-links">
+            <a class="read-bio" href="#">Contact <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="team-card">
+          <div class="avatar a3" role="img" aria-label="Photo of Leader Name"></div>
+          <div class="team-info">
+            <h3>Leader Name</h3>
+            <p class="role">OWERRI</p>
+          </div>
+          <div class="team-links">
+            <a class="read-bio" href="#">Contact <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="team-card">
+          <div class="avatar a4" role="img" aria-label="Photo of Leader Name"></div>
+          <div class="team-info">
+            <h3>Leader Name</h3>
+            <p class="role">ABA</p>
+          </div>
+          <div class="team-links">
+            <a class="read-bio" href="#">Contact <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+
+        <article class="team-card">
+          <div class="avatar a4" role="img" aria-label="Photo of Leader Name"></div>
+          <div class="team-info">
+            <h3>Leader Name</h3>
+            <p class="role">OSOGBO</p>
+          </div>
+          <div class="team-links">
+            <a class="read-bio" href="#">Contact <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 4. Call to action ===== -->
+    <section class="cta-band" id="contact" aria-labelledby="cta-title">
+      <h2 id="cta-title">Better care begins <em>today</em></h2>
+      <p>Explore the communities we support.</p>
+      <div class="cta-buttons">
+        <a class="cta-btn" href="services.html#disability">Disability services</a>
+        <a class="cta-btn" href="services.html#community">Community supports</a>
+        <a class="cta-btn" href="services.html#nursing">Nursing services</a>
+        <a class="cta-btn" href="services.html#hospital">Hospital care services</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="services.html#disability">Disability services</a></li>
+          <li><a href="services.html#community">Community supports</a></li>
+          <li><a href="services.html#nursing">Nursing services</a></li>
+          <li><a href="services.html#hospital">Hospital care services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="about.html#team-title">Leadership team</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Support</h2>
+        <ul>
+          <li><a href="contact.html">Contact us</a></li>
+          <li><a href="about.html#team-title">Resources</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Stay connected</h2>
+        <ul>
+          <li><a href="contact.html">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year">2026</span> CUC Home Care. All rights reserved.</p>
+      <ul class="footer-legal">
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#">Terms of use</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="java.js"></script>
+</body>
+</html>
